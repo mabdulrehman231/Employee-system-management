@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+sqlalchemy
+python-dotenv
+python-jose[cryptography]
+passlib[argon2]
+python-multipart
+pydantic
+email-validator
+jinja2
+openpyxl
+apscheduler
+python-dateutil
